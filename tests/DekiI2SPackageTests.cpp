@@ -38,12 +38,12 @@ const Deki::ComponentMeta* DekiI2SGetAutoComponentMeta(int)
 // The entry points, from the package's entry file.
 extern "C"
 {
-    int DekiI2SEnsureRegistered(void);
-    const char* DekiPluginGetName(void);
-    const char* DekiPluginGetVersion(void);
-    void DekiPluginShutdown(void);
-    int DekiPluginGetComponentCount(void);
-    void DekiPluginRegisterComponents(void);
+    int DekiI2SEnsureRegistered();
+    const char* DekiPluginGetName();
+    const char* DekiPluginGetVersion();
+    void DekiPluginShutdown();
+    int DekiPluginGetComponentCount();
+    void DekiPluginRegisterComponents();
 }
 
 namespace
