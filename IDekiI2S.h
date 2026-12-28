@@ -13,7 +13,9 @@ namespace DekiI2s
 /// driver gets one from DekiI2S::Create(), sets pins and format through
 /// PackageConfig, then streams samples with Write().
 ///
-/// Pin names in PackageConfig.pins: "BCLK", "LRCLK", "DOUT".
+/// Pin names in PackageConfig.pins: "BCLK", "LRCLK", "DOUT", and "MCLK" for a
+/// chip that needs a master clock: 256 times the sample rate. Without it none
+/// is sent.
 /// Settings in PackageConfig.settings:
 ///   "i2sPort"         -> int (default 0)
 ///   "sampleRate"      -> int (default 16000)
